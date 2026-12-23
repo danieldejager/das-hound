@@ -1,0 +1,13 @@
+[Unit]
+Description=D.A.S.Hound AusCert collector
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+ExecStart=/usr/local/bin/das-hound run
+Restart=on-failure
+RestartSec=30
+
+[Install]
+WantedBy=default.target

@@ -1,0 +1,41 @@
+[package]
+name = "das-hound"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+description = "Background scheduler that collects AusCert bulletins and MSINs for D.A.S.Hound"
+
+[[bin]]
+name = "das-hound"
+path = "src/main.rs"
+
+[dependencies]
+das-hound-store = { path = "../das-hound-store" }
+chrono.workspace = true
+clap = { version = "4", features = ["derive"] }
+quick-xml = "0.37"
+reqwest = { version = "0.12", default-features = false, features = ["json", "rustls-tls"] }
+rpassword = "7"
+rusqlite.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "signal", "time", "sync", "io-util", "io-std"] }
+toml = "0.8"
+tracing.workspace = true
+tracing-subscriber = { version = "0.3", features = ["fmt", "env-filter"] }
+zeroize = { version = "1", features = ["derive"] }
+
+[target.'cfg(unix)'.dependencies]
+keyring = { version = "3", features = ["apple-native", "sync-secret-service", "crypto-rust"] }
+
+[target.'cfg(windows)'.dependencies]
+keyring = { version = "3", features = ["windows-native"] }
+windows-service = "0.7"
+
+[dev-dependencies]
+tempfile = "3"
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "time"] }
+wiremock = "0.6"

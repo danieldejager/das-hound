@@ -1,0 +1,13 @@
+{
+  "msins": [
+    { "id": "msin-id-example-0001" },
+    { "msin_id": "msin-id-example-0002" }
+  ],
+  "page": 1,
+  "prev_page": null,
+  "next_page": null,
+  "total_pages": 1,
+  "page_size": 100,
+  "total_documents": 2,
+  "total_count": 2
+}
