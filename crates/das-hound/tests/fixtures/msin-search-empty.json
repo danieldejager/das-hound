@@ -1,0 +1,20 @@
+{
+  "msins": [{}],
+  "page": 1,
+  "prev_page": null,
+  "next_page": 2,
+  "total_pages": 10,
+  "page_size": 20,
+  "total_documents": 200,
+  "total_count": 200,
+  "age_filter": 2,
+  "include_exclude": "include",
+  "search_field": "any",
+  "search_string": null,
+  "search_query": "",
+  "sort_by": "age",
+  "sort_order": "desc",
+  "severity": ["low", "medium", "high", "critical"],
+  "start_date": "2024-11-01",
+  "end_date": "2024-11-07"
+}

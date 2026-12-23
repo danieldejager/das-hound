@@ -1,0 +1,16 @@
+{
+  "id": "msin-id-example-0002",
+  "severity": "high",
+  "endpoint_hostname": "example-host2.network.org",
+  "endpoint_ip": "192.168.1.2",
+  "endpoint_port": 443,
+  "exposure_id": "open-https",
+  "exposure_taxonomy": "other",
+  "exposure_type": "other",
+  "exposure_name": "Accessible-HTTPS",
+  "source": "shadowserver",
+  "source_documentation": "https://www.shadowserver.org/",
+  "cves": ["CVE-2026-0001"],
+  "observed_datetime": "2024-10-14 06:27:08+1000",
+  "observed_epoch_time": 1728851228
+}

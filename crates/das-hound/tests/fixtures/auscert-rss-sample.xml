@@ -1,0 +1,392 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:ns0="http://www.w3.org/2005/Atom" xmlns:ns1="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>Security Bulletins</title><link>http://portal.auscert.org.au/bulletins/</link><description>Latest published security bulletins. See https://www.auscert.org.au/rss/ for feed information.</description><ns0:link href="http://portal.auscert.org.au/rss/bulletins/" rel="self" /><language>en-au</language><lastBuildDate>Wed, 23 Dec 2026 03:52:20 +0000</lastBuildDate><item><title>suse/kiosk/tigervnc-x11vnc: CVSS (Max): 7.4</title><link>http://portal.auscert.org.au/bulletins/ESB-2026.17161/</link><description> </description><pubDate>Wed, 23 Dec 2026 03:52:20 +0000</pubDate><guid>http://portal.auscert.org.au/bulletins/ESB-2026.17161/</guid><ns1:encoded>&lt;pre&gt;===========================================================================
+             AUSCERT External Security Bulletin Redistribution             
+                                                                           
+                              ESB-2026.17161                               
+               Security update of suse/kiosk/tigervnc-x11vnc               
+                             23 December 2026                              
+                                                                           
+===========================================================================
+
+        AUSCERT Security Bulletin Summary
+        ---------------------------------
+
+Product:           suse/kiosk/tigervnc-x11vnc                              
+Publisher:         SUSE                                                    
+Operating System:  SUSE                                                    
+Resolution:        Patch/Upgrade                                           
+CVE Names:         CVE-2026-86138 CVE-2026-86143 CVE-2026-86140            
+                   CVE-2026-86137 CVE-2026-76781 CVE-2026-86141            
+                   CVE-2026-86142 CVE-2026-86144 CVE-2026-109088           
+                   CVE-2026-15059                                          
+
+Original Bulletin:
+   https://www.suse.com/support/update/announcement/2026/suse-cu-2026:16576-1/
+
+Comment: CVSS (Max):  7.4 CVE-2026-86140 (CVSS:3.1/AV:L/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H)
+         CVSS Source: SUSE                                                 
+         Calculator:  https://www.first.org/cvss/calculator/3.1#CVSS:3.1/AV:L/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H
+                                                                           
+         EPSS (Max):  0.3% (28th) CVE-2026-109088 2026-12-22               
+
+
+- --------------------------BEGIN INCLUDED TEXT--------------------
+
+Security update of suse/kiosk/tigervnc-x11vnc
+
+______________________________________________________________________________
+
+Container Advisory ID SUSE-CU-2026:16576-1
+Container Tags     suse/kiosk/tigervnc-x11vnc:1,
+                   suse/kiosk/tigervnc-x11vnc:1.14,
+                   suse/kiosk/tigervnc-x11vnc:1.14-64.16
+Container Release  64.16
+References         Bug 1279963 Bug 1279964 Bug 1279966 Bug 1279967 Bug 1279968
+                   Bug 1279969 Bug 1279970 Bug 1281148 CVE-2026-76781
+                   CVE-2026-86137 CVE-2026-86138 CVE-2026-86140 CVE-2026-86141
+                   CVE-2026-86142 CVE-2026-86143 CVE-2026-86144 Bug 1262305 Bug
+                   1267644 Bug 1267647 Bug 1284982 Bug 1285434 CVE-2026-15059
+                   Bug 1285083 CVE-2026-109088
+
+______________________________________________________________________________
+
+The following patches have been included in this update:
++----------+------------------------------------------------------------------+
+|Advisory  |SUSE-SU-2026:5679-1                                               |
+|ID        |                                                                  |
++----------+------------------------------------------------------------------+
+|Released  |Wed Dec 9 11:33:00 2026                                           |
++----------+------------------------------------------------------------------+
+|Summary   |Security update for libxml2                                       |
++----------+------------------------------------------------------------------+
+|Type      |security                                                          |
++----------+------------------------------------------------------------------+
+|Severity  |important                                                         |
++----------+------------------------------------------------------------------+
+|          |Bug 1279963 , Bug 1279964 , Bug 1279966 , Bug 1279967 , Bug       |
+|References|1279968 , Bug 1279969 , Bug 1279970 , Bug 1281148 , CVE-2026-76781|
+|          |, CVE-2026-86137 , CVE-2026-86138 , CVE-2026-86140 ,              |
+|          |CVE-2026-86141 , CVE-2026-86142 , CVE-2026-86143 , CVE-2026-86144 |
++----------+------------------------------------------------------------------+
+Description:
+
+This update for libxml2 fixes the following issues:
+
+  o CVE-2026-76781: NULL pointer dereference parsing nextCatalog without
+    catalog attribute (bsc#1281148).
+  o CVE-2026-86137: Denial of Service via out-of-bounds read in
+    xmlFAParsePosCharGroup (bsc#1279963).
+  o CVE-2026-86138: integer overflow and resultant heap-based buffer overflow
+    in xmlDictAddQString in dict.c (bsc#1279964).
+  o CVE-2026-86140: stack-based buffer overflow in xmlSnprintfElements in
+    valid.c (bsc#1279966).
+  o CVE-2026-86141: NULL pointer dereference in xmlRegNewParserCtxt after a
+    strdup failure (bsc#1279967).
+  o CVE-2026-86142: heap-based buffer overflow in xmlXPtrEvalXPtrPart (bsc#
+    1279968).
+  o CVE-2026-86143: integer overflow before in xmlOutputWriteCallback and
+    xmlBufUse (bsc#1279969).
+  o CVE-2026-86144: xmlXIncludeProcess and xmlXIncludeProcessTree do not
+    propagate parseFlags (bsc#1279970).
+
++----------+------------------------------------------------------------------+
+|Advisory  |SUSE-SU-2026:5690-1                                               |
+|ID        |                                                                  |
++----------+------------------------------------------------------------------+
+|Released  |Wed Dec 9 11:56:14 2026                                           |
++----------+------------------------------------------------------------------+
+|Summary   |Security update for systemd                                       |
++----------+------------------------------------------------------------------+
+|Type      |security                                                          |
++----------+------------------------------------------------------------------+
+|Severity  |moderate                                                          |
++----------+------------------------------------------------------------------+
+|References|Bug 1262305 , Bug 1267644 , Bug 1267647 , Bug 1284982 , Bug       |
+|          |1285434 , CVE-2026-15059                                          |
++----------+------------------------------------------------------------------+
+Description:
+
+This update for systemd fixes the following issues:
+Security issue fixed:
+
+  o DoS via unprivileged IPC to various components (bsc#1267647).
+  o CVE-2026-15059: RestrictRealtime= can be bypassed with sched_setattr() (bsc
+    #1285434).
+
+
+Other fixes:
+
+  o Soft reboot did not restart user services with default.target (bsc#
+    1262305).
+  o systemd: seccomp filters comparing int syscall arguments can be bypassed by
+    setting bits above bit 31 (bsc#1284982).
+
++-----------+-----------------------------+
+|Advisory ID|SUSE-SU-2026:5692-1          |
++-----------+-----------------------------+
+|Released   |Wed Dec 9 11:58:56 2026      |
++-----------+-----------------------------+
+|Summary    |Security update for libXtst  |
++-----------+-----------------------------+
+|Type       |security                     |
++-----------+-----------------------------+
+|Severity   |moderate                     |
++-----------+-----------------------------+
+|References |Bug 1285083 , CVE-2026-109088|
++-----------+-----------------------------+
+Description:
+
+This update for libXtst fixes the following issue:
+
+  o CVE-2026-109088: libXtst RECORD EnableContext Reply Endless Loop (bsc#
+    1285083).
+
+- --------------------------END INCLUDED TEXT----------------------
+
+You have received this e-mail bulletin as a result of your organisation's
+registration with AUSCERT. The mailing list you are subscribed to is
+maintained within your organisation, so if you do not wish to continue
+receiving these bulletins you should contact your local IT manager. If
+you do not know who that is, please send an email to auscert@auscert.org.au
+and we will forward your request to the appropriate person.
+
+NOTE: Third Party Rights
+This security bulletin is provided as a service to AUSCERT's members.  As
+AUSCERT did not write the document quoted above, AUSCERT has had no control
+over its content. The decision to follow or act on information or advice
+contained in this security bulletin is the responsibility of each user or
+organisation, and should be considered in accordance with your organisation's
+site policies and procedures. AUSCERT takes no responsibility for consequences
+which may arise from following or acting on information or advice contained in
+this security bulletin.
+
+NOTE: This is only the original release of the security bulletin.  It may
+not be updated when updates to the original are made.  If downloading at
+a later date, it is recommended that the bulletin is retrieved directly
+from the author's website to ensure that the information is still current.
+
+Contact information for the authors of the original document is included
+in the Security Bulletin above.  If you have any questions or need further
+information, please contact them directly.
+
+Previous advisories and external security bulletins can be retrieved from:
+
+        https://portal.auscert.org.au/bulletins/
+
+===========================================================================
+ AUSCERT
+ The University of Queensland, Brisbane QLD 4072 Australia
+ e: auscert@auscert.org.au
+ t: +61 (0)7 3365 4417
+
+ Allies in Cyber Security
+===========================================================================
+
+&lt;/pre&gt;</ns1:encoded></item><item><title>suse/kiosk/tigervnc-x11vnc: CVSS (Max): 7.8</title><link>http://portal.auscert.org.au/bulletins/ESB-2026.17160/</link><description> </description><pubDate>Wed, 23 Dec 2026 03:52:15 +0000</pubDate><guid>http://portal.auscert.org.au/bulletins/ESB-2026.17160/</guid><ns1:encoded>&lt;pre&gt;===========================================================================
+             AUSCERT External Security Bulletin Redistribution             
+                                                                           
+                              ESB-2026.17160                               
+               Security update of suse/kiosk/tigervnc-x11vnc               
+                             23 December 2026                              
+                                                                           
+===========================================================================
+
+        AUSCERT Security Bulletin Summary
+        ---------------------------------
+
+Product:           suse/kiosk/tigervnc-x11vnc                              
+Publisher:         SUSE                                                    
+Operating System:  SUSE                                                    
+Resolution:        Patch/Upgrade                                           
+CVE Names:         CVE-2026-109908                                         
+
+Original Bulletin:
+   https://www.suse.com/support/update/announcement/2026/suse-cu-2026:16578-1/
+
+Comment: CVSS (Max):  7.8 CVE-2026-109908 (CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H)
+         CVSS Source: SUSE                                                 
+         Calculator:  https://www.first.org/cvss/calculator/3.1#CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H
+                                                                           
+         EPSS (Max):  0.2% (8th) CVE-2026-109908 2026-12-22                
+
+
+- --------------------------BEGIN INCLUDED TEXT--------------------
+
+Security update of suse/kiosk/tigervnc-x11vnc
+
+______________________________________________________________________________
+
+Container Advisory ID SUSE-CU-2026:16578-1
+Container Tags     suse/kiosk/tigervnc-x11vnc:1,
+                   suse/kiosk/tigervnc-x11vnc:1.14,
+                   suse/kiosk/tigervnc-x11vnc:1.14-64.21
+Container Release  64.21
+References         Bug 1289302 CVE-2026-109908
+
+______________________________________________________________________________
+
+The following patches have been included in this update:
++-----------+------------------------------+
+|Advisory ID|SUSE-SU-2026:5750-1           |
++-----------+------------------------------+
+|Released   |Thu Dec 10 12:00:55 2026      |
++-----------+------------------------------+
+|Summary    |Security update for libfontenc|
++-----------+------------------------------+
+|Type       |security                      |
++-----------+------------------------------+
+|Severity   |important                     |
++-----------+------------------------------+
+|References |Bug 1289302 , CVE-2026-109908 |
++-----------+------------------------------+
+Description:
+
+This update for libfontenc fixes the following issue:
+
+  o CVE-2026-109908: .enc encoding-file parser can cause a heap out-of-bounds
+    write (bsc#1289302).
+
+- --------------------------END INCLUDED TEXT----------------------
+
+You have received this e-mail bulletin as a result of your organisation's
+registration with AUSCERT. The mailing list you are subscribed to is
+maintained within your organisation, so if you do not wish to continue
+receiving these bulletins you should contact your local IT manager. If
+you do not know who that is, please send an email to auscert@auscert.org.au
+and we will forward your request to the appropriate person.
+
+NOTE: Third Party Rights
+This security bulletin is provided as a service to AUSCERT's members.  As
+AUSCERT did not write the document quoted above, AUSCERT has had no control
+over its content. The decision to follow or act on information or advice
+contained in this security bulletin is the responsibility of each user or
+organisation, and should be considered in accordance with your organisation's
+site policies and procedures. AUSCERT takes no responsibility for consequences
+which may arise from following or acting on information or advice contained in
+this security bulletin.
+
+NOTE: This is only the original release of the security bulletin.  It may
+not be updated when updates to the original are made.  If downloading at
+a later date, it is recommended that the bulletin is retrieved directly
+from the author's website to ensure that the information is still current.
+
+Contact information for the authors of the original document is included
+in the Security Bulletin above.  If you have any questions or need further
+information, please contact them directly.
+
+Previous advisories and external security bulletins can be retrieved from:
+
+        https://portal.auscert.org.au/bulletins/
+
+===========================================================================
+ AUSCERT
+ The University of Queensland, Brisbane QLD 4072 Australia
+ e: auscert@auscert.org.au
+ t: +61 (0)7 3365 4417
+
+ Allies in Cyber Security
+===========================================================================
+
+&lt;/pre&gt;</ns1:encoded></item><item><title>suse/kiosk/tigervnc-x11vnc: CVSS (Max): None</title><link>http://portal.auscert.org.au/bulletins/ESB-2026.17159/</link><description> </description><pubDate>Wed, 23 Dec 2026 03:51:58 +0000</pubDate><guid>http://portal.auscert.org.au/bulletins/ESB-2026.17159/</guid><ns1:encoded>&lt;pre&gt;===========================================================================
+             AUSCERT External Security Bulletin Redistribution             
+                                                                           
+                              ESB-2026.17159                               
+               Security update of suse/kiosk/tigervnc-x11vnc               
+                             23 December 2026                              
+                                                                           
+===========================================================================
+
+        AUSCERT Security Bulletin Summary
+        ---------------------------------
+
+Product:           suse/kiosk/tigervnc-x11vnc                              
+Publisher:         SUSE                                                    
+Operating System:  SUSE                                                    
+Resolution:        Patch/Upgrade                                           
+
+Original Bulletin:
+   https://www.suse.com/support/update/announcement/2026/suse-cu-2026:16584-1/
+
+Comment: CVSS (Max):  None available when published                        
+                                                                           
+         EPSS (Max):  None available when published                        
+
+
+- --------------------------BEGIN INCLUDED TEXT--------------------
+
+Security update of suse/kiosk/tigervnc-x11vnc
+
+______________________________________________________________________________
+
+Container Advisory ID SUSE-CU-2026:16584-1
+Container Tags     suse/kiosk/tigervnc-x11vnc:1,
+                   suse/kiosk/tigervnc-x11vnc:1.14,
+                   suse/kiosk/tigervnc-x11vnc:1.14-64.30
+Container Release  64.30
+References         Bug 1291898
+
+______________________________________________________________________________
+
+The following patches have been included in this update:
++-----------+-------------------------------+
+|Advisory ID|SUSE-SU-2026:6060-1            |
++-----------+-------------------------------+
+|Released   |Thu Dec 17 09:40:31 2026       |
++-----------+-------------------------------+
+|Summary    |Security update for libsemanage|
++-----------+-------------------------------+
+|Type       |security                       |
++-----------+-------------------------------+
+|Severity   |moderate                       |
++-----------+-------------------------------+
+|References |Bug 1291898                    |
++-----------+-------------------------------+
+Description:
+
+This update for libsemanage fixes the following issue:
+
+  o GHSA-jvcf-rc9g-vh7r: file-context injection via crafted NSS strings (bsc#
+    1291898).
+
+- --------------------------END INCLUDED TEXT----------------------
+
+You have received this e-mail bulletin as a result of your organisation's
+registration with AUSCERT. The mailing list you are subscribed to is
+maintained within your organisation, so if you do not wish to continue
+receiving these bulletins you should contact your local IT manager. If
+you do not know who that is, please send an email to auscert@auscert.org.au
+and we will forward your request to the appropriate person.
+
+NOTE: Third Party Rights
+This security bulletin is provided as a service to AUSCERT's members.  As
+AUSCERT did not write the document quoted above, AUSCERT has had no control
+over its content. The decision to follow or act on information or advice
+contained in this security bulletin is the responsibility of each user or
+organisation, and should be considered in accordance with your organisation's
+site policies and procedures. AUSCERT takes no responsibility for consequences
+which may arise from following or acting on information or advice contained in
+this security bulletin.
+
+NOTE: This is only the original release of the security bulletin.  It may
+not be updated when updates to the original are made.  If downloading at
+a later date, it is recommended that the bulletin is retrieved directly
+from the author's website to ensure that the information is still current.
+
+Contact information for the authors of the original document is included
+in the Security Bulletin above.  If you have any questions or need further
+information, please contact them directly.
+
+Previous advisories and external security bulletins can be retrieved from:
+
+        https://portal.auscert.org.au/bulletins/
+
+===========================================================================
+ AUSCERT
+ The University of Queensland, Brisbane QLD 4072 Australia
+ e: auscert@auscert.org.au
+ t: +61 (0)7 3365 4417
+
+ Allies in Cyber Security
+===========================================================================
+
+&lt;/pre&gt;</ns1:encoded></item></channel></rss>
